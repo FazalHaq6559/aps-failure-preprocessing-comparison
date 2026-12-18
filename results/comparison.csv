@@ -1,0 +1,13 @@
+model,technique,cv_cost,threshold,test_cost,false_pos,false_neg,recall,precision,pr_auc,seconds
+random_forest,1_baseline,41270,0.046,9790,429,11,0.9707,0.459,0.9232,174.1
+logistic,1_baseline,62930,0.012,16680,568,22,0.9413,0.3833,0.8162,22.9
+random_forest,2_drop_missing_indicators,41070,0.036,9460,496,9,0.976,0.4246,0.9228,122.8
+logistic,2_drop_missing_indicators,57260,0.024,16450,395,25,0.9333,0.4698,0.8255,28.9
+random_forest,3_log_robust,41340,0.056,9720,372,12,0.968,0.4939,0.9244,165.7
+logistic,3_log_robust,46550,0.016,13860,636,15,0.96,0.3614,0.8678,37.4
+random_forest,4_histogram_features,40650,0.036,10150,515,10,0.9733,0.4148,0.923,162.3
+logistic,4_histogram_features,50580,0.017,12880,638,13,0.9653,0.362,0.8456,22.3
+random_forest,5_pca,55790,0.03,12520,752,10,0.9733,0.3268,0.8661,223.7
+logistic,5_pca,66230,0.025,15050,655,17,0.9547,0.3534,0.8131,13.9
+random_forest,6_smote,37740,0.166,9600,460,10,0.9733,0.4424,0.879,443.2
+logistic,6_smote,57210,0.3,16340,734,18,0.952,0.3272,0.8234,75.4
